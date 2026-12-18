@@ -60,6 +60,11 @@ Versioning intent: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- npm (1.2.4): `@smilintux/skskills` 1.2.3 was blocked by npm's automated
+  review. With no `files` whitelist it shipped the whole repo (1,338 files, 12.6 MB
+  packed, bundled skill assets included), and `main`/`types` named files that did
+  not exist. The npm package is now a thin bridge to the Python CLI (`index.js`,
+  `index.d.ts`, `bin/cli.js` as `skskills-js`, no shell): 6 files, 17.9 kB.
 - Catalog entries backed by a Git repo now install without a local checkout. The
   obra/superpowers entries declare `git_path` instead of a machine-local `local`
   path, `install_from_catalog` clones the repo when the path is not bundled, and
