@@ -1,9 +1,19 @@
 {
   "name": "@smilintux/skskills",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "SKSkills - Sovereign Agent Skills framework. MCP-native skill management for AI agents.",
   "main": "index.js",
   "types": "index.d.ts",
+  "bin": {
+    "skskills-js": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "skskills",
     "skills",
